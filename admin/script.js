@@ -227,7 +227,7 @@ document.addEventListener('DOMContentLoaded', () => {
    //   const scrutiny = para[1]?.textContent.trim();
       const desc = para[2]?.textContent.trim(); // select description
       const title = para[3]?.textContent.trim(); // select title
-      const lastP = para.at(-1)?.textContent.trim();
+      const lastP = para.at(-1)?.textContent.trim(); // select last para
       
       para.slice(0, 4).forEach(p => p.remove());
     
