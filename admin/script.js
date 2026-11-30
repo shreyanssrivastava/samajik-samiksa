@@ -229,7 +229,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const title = para[3]?.textContent.trim(); // select title
       const lastP = para.at(-1)?.textContent.trim(); // select last para
       
-      para.slice(0, 4).forEach(p => p.remove());
+      para.slice(0, 4).forEach(p => p.remove()); // remove first four para
     
       const bodyText = data.body.textContent || "";
       const exactWords = bodyText.trim().split(/\s+/).filter(Boolean).length;
