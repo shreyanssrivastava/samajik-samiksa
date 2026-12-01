@@ -239,7 +239,7 @@ document.addEventListener('DOMContentLoaded', () => {
       };
       const words = approxWords(exactWords);
       const mins = Math.max(1, Math.ceil(words / 200));
-      const author = lastP.slice(2).trim();
+      const author = lastP.slice(2).trim(); // select author name
       const avatar = editor ? "editor" : "default";
       const bodyHTML = data.body.innerHTML;
 
