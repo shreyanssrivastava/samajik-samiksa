@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (res.ok) {
         await signOut(auth);
         toast.success("Logging out...")
-        location.replace('/');
+        location.replace('/'); // Redirect to home after logged out
       } else {
           toast.error("Something went wrong"); // On any error
       }
